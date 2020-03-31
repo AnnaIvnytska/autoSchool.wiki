@@ -1,0 +1,7 @@
+*Set up groovy as per these directions [[Setting up groovy in eclipse]]
+*Download and watch this video in vlc if you get stuck 
+*At this point you should be setup in groovy
+*Watch this video on the basics of groovy 
+*The presentation is here: 
+*If you have more questions on groovy take a look at the docs here: [[Groovy docs]]
+*Take a look at this presentation for some general testing terminology and tricks: [[Testing Techniques]]
